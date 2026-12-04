@@ -2639,7 +2639,7 @@
    "stars": 6587,
    "stars_display": "7RB",
    "forks": 410,
-   "language": "C++",
+   "language": "JavaScript",
    "license": "NOASSERTION",
    "desc": "Antigravity-Proxy itu patch buat Antigravity di Windows yang memaksa Antigravity jalan lewat proxy SOCKS5 atau HTTP tanpa mode TUN. Caranya injeksi DLL ke proses Antigravity, jadi cuma trafik Antigravity yang lewat proxy, trafik aplikasi lain tidak ikut. Kamu tidak butuh hak admin, dan patch ini mendukung Antigravity IDE, Antigravity desktop, sampai Antigravity CLI, plus pemakaian lewat ACP di JetBrains, Zed, dan VS Code. Ada juga plugin IDE bawaan yang menampilkan status proxy, pengaturan visual, log real time, IP keluar, sampai ringkasan sesi berisi token dan kuota. Patch ini dijaga otomatis, jadi kalau IDE diperbarui dan patch kehapus, patch dipulihkan sendiri saat start berikutnya. Repo ini sudah disukai 6.587 orang di GitHub.",
    "cocok": "Buat kamu yang pakai Antigravity di Windows dan butuh proxy tanpa ribet mode TUN.",
@@ -2649,7 +2649,7 @@
    "tags": [
     "ANTIGRAVITY",
     "Skill",
-    "C++"
+    "JavaScript"
    ],
    "origin": "KURASI",
    "edition": 45,
