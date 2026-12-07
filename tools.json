@@ -6966,6 +6966,81 @@
    "edition": 47,
    "edition_label": "Edisi #47",
    "blog": "spill-repo-skill-hermes-edisi-47"
+  },
+  {
+   "name": "jenslys/opencode-gemini-auth",
+   "owner": "jenslys",
+   "repo": "opencode-gemini-auth",
+   "url": "https://github.com/jenslys/opencode-gemini-auth",
+   "stars": 1777,
+   "stars_display": "2RB",
+   "forks": 117,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "Plugin ini nyambungin akun Gemini kamu ke OpenCode, jadi agent kamu bisa pakai model Gemini tanpa perlu API key berbayar. Pasang plugin-nya, login sekali pakai akun Google, dan OpenCode langsung bisa manggil Gemini buat ngoding bareng kamu. Ini jalan pintas buat yang mau coba OpenCode pakai model gratis, karena Gemini punya kuota gratis yang cukup buat kerja harian. Setup-nya singkat, tinggal ikut langkah di README, dan kamu langsung bisa ganti-ganti model Gemini dari dalam OpenCode. Cocok buat yang baru mulai pakai OpenCode dan pengin otak AI yang kuat tanpa keluar uang. Repo ini sudah disukai 1.777 orang di GitHub.",
+   "cocok": "Buat kamu yang pakai OpenCode dan pengin pakai model Gemini gratis tanpa ribet API key.",
+   "category": "OPENCODE",
+   "agent": "OPENCODE",
+   "date": "2026-12-07",
+   "tags": [
+    "OPENCODE",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "KURASI",
+   "edition": 48,
+   "edition_label": "Edisi #48",
+   "blog": "spill-repo-skill-opencode-edisi-48"
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "owner": "pbakaus",
+   "repo": "impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "stars": 123339,
+   "stars_display": "123RB",
+   "forks": 7526,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "desc": "Impeccable itu kosakata desain buat coding agent kamu, biar hasil kerja agent nggak cuma jalan, tapi juga rapi dan enak dilihat. Repo ini ngajarin agent cara mengarahkan desain dengan sentuhan polish yang lebih berani, lalu mereview hasilnya dengan kritik dan audit biar nggak ada AI slop yang lolos. Ada panduan buat nangkep desain yang asal-asalan sebelum masuk ke produk kamu. Cocok buat yang sering minta agent bikin UI, karena hasilnya langsung naik kelas tanpa kamu harus revisi berkali-kali. Repo ini sudah disukai 123.339 orang di GitHub.",
+   "cocok": "Buat kamu yang sering minta coding agent bikin UI dan pengin hasilnya rapi, bukan asal jadi.",
+   "category": "OPENCODE",
+   "agent": "OPENCODE",
+   "date": "2026-12-07",
+   "tags": [
+    "OPENCODE",
+    "Skill",
+    "Rust"
+   ],
+   "origin": "KURASI",
+   "edition": 48,
+   "edition_label": "Edisi #48",
+   "blog": "spill-repo-skill-opencode-edisi-48"
+  },
+  {
+   "name": "mastra-ai/mastra",
+   "owner": "mastra-ai",
+   "repo": "mastra",
+   "url": "https://github.com/mastra-ai/mastra",
+   "stars": 30059,
+   "stars_display": "30RB",
+   "forks": 3193,
+   "language": "TypeScript",
+   "license": null,
+   "desc": "Mastra itu framework TypeScript modern buat bangun aplikasi dan agent AI, dari yang sederhana sampai yang kompleks. Di dalamnya ada semua yang dibutuhin agent: alat buat manggil model, memori, workflow, sampai integrasi ke berbagai layanan. Framework ini dirancang supaya kamu bisa bangun agent yang beneran produksi, bukan cuma demo, dengan kode yang tetap rapi dan gampang dirawat. Cocok buat developer TypeScript yang mau serius bangun produk berbasis agent. Repo ini sudah disukai 30.059 orang di GitHub.",
+   "cocok": "Buat developer TypeScript yang mau bangun aplikasi dan agent AI yang siap produksi.",
+   "category": "OPENCODE",
+   "agent": "OPENCODE",
+   "date": "2026-12-07",
+   "tags": [
+    "OPENCODE",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "KURASI",
+   "edition": 48,
+   "edition_label": "Edisi #48",
+   "blog": "spill-repo-skill-opencode-edisi-48"
   }
  ],
  "collections": [
