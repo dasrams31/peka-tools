@@ -7939,6 +7939,56 @@
       "edition": 55,
       "edition_label": "Edisi #55",
       "blog": "spill-repo-skill-hermes-edisi-55"
+    },
+    {
+      "name": "getpaseo/paseo",
+      "owner": "getpaseo",
+      "repo": "paseo",
+      "url": "https://github.com/getpaseo/paseo",
+      "stars": 28219,
+      "stars_display": "28RB",
+      "forks": 3511,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "desc": "Satu agent di laptop, satu lagi di HP, tapi ngaturnya masih pindah pindah aplikasi? Paseo bikin kamu ngatur banyak coding agent dari desktop dan mobile dalam satu tempat. Jadi kamu bisa pantau dan perintah agent pas lagi jauh dari meja kerja. Disukai 28 ribu orang dan masih diperbarui hari ini juga. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+      "cocok": "Buat developer yang jalanin beberapa coding agent sekaligus dan mau ngaturnya dari HP juga.",
+      "category": "OPENCODE",
+      "agent": "OPENCODE",
+      "date": "2026-12-16",
+      "tags": [
+        "OPENCODE",
+        "Skill",
+        "TypeScript"
+      ],
+      "origin": "KURASI",
+      "edition": 56,
+      "edition_label": "Edisi #56",
+      "blog": "spill-repo-skill-opencode-edisi-56"
+    },
+    {
+      "name": "gmickel/flow-next",
+      "owner": "gmickel",
+      "repo": "flow-next",
+      "url": "https://github.com/gmickel/flow-next",
+      "stars": 738,
+      "stars_display": "738",
+      "forks": 64,
+      "language": "Python",
+      "license": "MIT",
+      "desc": "Permintaan fitur sering berhenti jadi catatan, nggak pernah jadi pull request beneran? Flow-Next ngubah permintaan fitur jadi pull request lengkap dengan spec, review lintas model otomatis, QA langsung, dan bukti buat tiap kebutuhan. Plugin ini jalan di OpenCode, Claude Code, Codex, Cursor, dan beberapa agent lain. Jadi hasil agent nggak cuma kode, tapi kode yang ada buktinya. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat tim kecil yang mau hasil agent langsung rapi jadi pull request dengan bukti QA.",
+      "category": "OPENCODE",
+      "agent": "OPENCODE",
+      "date": "2026-12-16",
+      "tags": [
+        "OPENCODE",
+        "Skill",
+        "Python"
+      ],
+      "origin": "KURASI",
+      "edition": 56,
+      "edition_label": "Edisi #56",
+      "blog": "spill-repo-skill-opencode-edisi-56"
     }
   ],
   "collections": [
