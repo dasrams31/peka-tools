@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-19",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -8234,6 +8234,131 @@
    "blog": "spill-repo-skill-claude-edisi-58",
    "tags": [
     "Claude",
+    "Skill",
+    "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "sarvarbekabdupattoyev/dictator-win",
+   "owner": "sarvarbekabdupattoyev",
+   "repo": "dictator-win",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "stars": 1295,
+   "stars_display": "1,3rb",
+   "forks": 78,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "desc": "Hermes kamu di Windows masih susah disuruh pegang aplikasi sendiri? Dictator Win adalah agent Hermes open source buat Windows yang bisa mengendalikan aplikasi, file, dan Chrome. Tugas bisa dikirim lewat Telegram, sementara eksekusinya jalan di Docker terisolasi. Ada Deep Memory yang bisa dijelajahi sebagai graf interaktif. Disukai 1.295 orang, lisensi Apache-2.0.",
+   "cocok": "Buat pengguna Windows yang mau Hermes kerja di aplikasi dan browser, bukan cuma chat.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 59,
+   "edition_label": "Edisi #59",
+   "date": "2026-12-19",
+   "blog": "spill-repo-skill-hermes-edisi-59",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "100yenadmin/hermes-plan-mode",
+   "owner": "100yenadmin",
+   "repo": "hermes-plan-mode",
+   "url": "https://github.com/100yenadmin/hermes-plan-mode",
+   "stars": 1286,
+   "stars_display": "1,3rb",
+   "forks": 13,
+   "language": "Python",
+   "license": "MIT",
+   "desc": "Agent kamu suka langsung mengubah file padahal rencananya belum kamu setujui? Hermes Plan Mode bikin Hermes menjelajah secara read-only dulu, lalu menulis rencana. Tool editnya tetap terkunci sampai kamu menyetujui rencana itu. Jadi kamu bisa cek arah kerjanya sebelum ada file yang berubah. Disukai 1.286 orang, lisensi MIT.",
+   "cocok": "Buat yang mau kontrol penuh sebelum agent menyentuh file proyek.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 59,
+   "edition_label": "Edisi #59",
+   "date": "2026-12-19",
+   "blog": "spill-repo-skill-hermes-edisi-59",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "sno-ai/sno-station",
+   "owner": "sno-ai",
+   "repo": "sno-station",
+   "url": "https://github.com/sno-ai/sno-station",
+   "stars": 1035,
+   "stars_display": "1,0rb",
+   "forks": 372,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "desc": "Claude Code kamu kena limit di tengah tugas, lalu konteksnya harus diulang dari awal? Sno Station menyatukan Codex, Claude Code, Cursor, dan Hermes Agent dalam satu tim. Saat satu agent mentok, agent lain bisa mengambil alih dari memori yang sama. Mereka juga bisa saling menyerahkan pekerjaan dan mereview kode. Disukai 1.035 orang, lisensi Apache-2.0.",
+   "cocok": "Buat yang pakai beberapa coding agent dan capek mengulang konteks tiap pindah tool.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 59,
+   "edition_label": "Edisi #59",
+   "date": "2026-12-19",
+   "blog": "spill-repo-skill-hermes-edisi-59",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "awizemann/scarf",
+   "owner": "awizemann",
+   "repo": "scarf",
+   "url": "https://github.com/awizemann/scarf",
+   "stars": 948,
+   "stars_display": "948",
+   "forks": 66,
+   "language": "Swift",
+   "license": "MIT",
+   "desc": "Hermes kamu di Mac dan iPhone masih dibuka lewat browser atau terminal? Scarf adalah aplikasi native macOS dan iOS buat agent Hermes. Ada multi-window, multi-server lokal dan remote lewat SSH, chat, dashboard, sesi, memori, cron, dan MCP. Semua dikelola dari aplikasi yang memang dibuat buat platform Apple. Disukai 948 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Mac dan iPhone yang mau Hermes terasa seperti aplikasi asli.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 59,
+   "edition_label": "Edisi #59",
+   "date": "2026-12-19",
+   "blog": "spill-repo-skill-hermes-edisi-59",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Swift"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "electricsheephq/lcm-x",
+   "owner": "electricsheephq",
+   "repo": "lcm-x",
+   "url": "https://github.com/electricsheephq/lcm-x",
+   "stars": 908,
+   "stars_display": "908",
+   "forks": 39,
+   "language": "Python",
+   "license": "MIT",
+   "desc": "Hermes kamu lupa obrolan lama gara gara konteksnya dipadatkan? LCM-X menyimpan setiap turn di penyimpanan lokal tanpa dibuang lewat compaction. Agent tetap bisa mencari lagi isi percakapan lama saat dibutuhkan. Memori jangka panjangnya jadi lebih utuh dan bisa ditelusuri. Disukai 908 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Hermes yang butuh ingatan percakapan lengkap dan bisa dicari.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 59,
+   "edition_label": "Edisi #59",
+   "date": "2026-12-19",
+   "blog": "spill-repo-skill-hermes-edisi-59",
+   "tags": [
+    "Hermes",
     "Skill",
     "Python"
    ],
