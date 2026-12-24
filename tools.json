@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-24",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -8861,6 +8861,131 @@
     "Hermes",
     "Skill",
     "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "exa-labs/exa-mcp-server",
+   "owner": "exa-labs",
+   "repo": "exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "stars": 5372,
+   "stars_display": "5,4RB",
+   "forks": 428,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "OpenCode kamu jawab pakai data lama karena nggak bisa browsing sendiri? Exa MCP Server nyambungin OpenCode ke pencarian web dan pembacaan halaman lewat MCP. Kamu bisa minta dia cari info terbaru, lalu baca isi halamannya sebagai teks bersih buat diringkas. Ada juga skill pencarian bawaannya buat riset yang butuh sumber segar. Disukai 5.372 orang, lisensi MIT.",
+   "cocok": "Buat yang OpenCode-nya sering mentok info terbaru dan capek copas hasil browsing manual.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 64,
+   "edition_label": "Edisi #64",
+   "date": "2026-12-24",
+   "blog": "spill-repo-skill-opencode-edisi-64",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "joshuadavidthomas/opencode-agent-memory",
+   "owner": "joshuadavidthomas",
+   "repo": "opencode-agent-memory",
+   "url": "https://github.com/joshuadavidthomas/opencode-agent-memory",
+   "stars": 383,
+   "stars_display": "383",
+   "forks": 30,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "OpenCode kamu lupa lagi tiap ganti sesi, padahal kemarin udah dijelasin panjang lebar? Plugin ini ngasih dia blok memori Markdown yang bisa dia baca dan ubah sendiri. Ada blok persona, blok tentang kamu, dan blok proyek, plus jurnal buat nyimpan temuan penting. Memorinya awet lewat ganti sesi dan compaction, jadi konteks nggak mulai dari nol terus. Disukai 383 orang, lisensi MIT.",
+   "cocok": "Buat yang capek ngulang konteks proyek yang sama tiap buka OpenCode.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 64,
+   "edition_label": "Edisi #64",
+   "date": "2026-12-24",
+   "blog": "spill-repo-skill-opencode-edisi-64",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "omagents/omagents",
+   "owner": "omagents",
+   "repo": "omagents",
+   "url": "https://github.com/omagents/omagents",
+   "stars": 329,
+   "stars_display": "329",
+   "forks": 2,
+   "language": "JavaScript",
+   "license": "MIT",
+   "desc": "Skill OpenCode kamu numpuk tapi yang kepanggil sering nggak nyambung sama tugasnya? OmAgents itu toolkit berisi 31 skill, gabungan 16 skill OmAgents dan 15 Superpowers. Isi skill baru dimuat pas dipilih, jadi prompt awal tetap ramping dan kuota konteks nggak kebuang percuma. Ada juga job board buat subagent latar dan integrasi MCP buat riset. Disukai 329 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin stok skill lengkap tanpa bikin OpenCode berat di awal sesi.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 64,
+   "edition_label": "Edisi #64",
+   "date": "2026-12-24",
+   "blog": "spill-repo-skill-opencode-edisi-64",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "JavaScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "antongulin/opencode-skill-creator",
+   "owner": "antongulin",
+   "repo": "opencode-skill-creator",
+   "url": "https://github.com/antongulin/opencode-skill-creator",
+   "stars": 208,
+   "stars_display": "208",
+   "forks": 27,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "desc": "Skill bikinanmu sendiri nggak pernah kepanggil, atau malah kepanggil di tugas yang salah? Skill Creator ini bantu bikin, ngetes, dan ngerapikan skill OpenCode dari awal. Ada 14 tool buat validasi, uji pemicu, dan bandingin hasil sebelum skill-nya dipasang. Jadi kamu tahu skill-nya beneran jalan, bukan cuma nebak dari deskripsinya. Disukai 208 orang, lisensi Apache-2.0.",
+   "cocok": "Buat yang mulai bikin skill sendiri dan pengin hasilnya terukur.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 64,
+   "edition_label": "Edisi #64",
+   "date": "2026-12-24",
+   "blog": "spill-repo-skill-opencode-edisi-64",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "juhas96/opencode-plugin-preload-skills",
+   "owner": "juhas96",
+   "repo": "opencode-plugin-preload-skills",
+   "url": "https://github.com/juhas96/opencode-plugin-preload-skills",
+   "stars": 13,
+   "stars_display": "13",
+   "forks": 4,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "Kuota konteks OpenCode kamu habis cuma buat muat skill yang belum tentu kepakai? Plugin preload ini muat skill sesuai konteks, misalnya pas kamu nyentuh file Python atau TypeScript. Ada batas token yang bisa kamu atur, mode ringkasan, dan laporan skill mana yang beneran kepakai. Skill yang nggak relevan nggak ikut menuhin prompt. Disukai 13 orang, lisensi MIT.",
+   "cocok": "Buat yang skill-nya banyak dan pengin konteks tetap hemat.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 64,
+   "edition_label": "Edisi #64",
+   "date": "2026-12-24",
+   "blog": "spill-repo-skill-opencode-edisi-64",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
    ],
    "origin": "SPILL"
   }
