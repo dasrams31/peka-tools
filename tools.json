@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -8986,6 +8986,131 @@
     "OpenCode",
     "Skill",
     "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "minhdevtry/agy-byom",
+   "owner": "minhdevtry",
+   "repo": "agy-byom",
+   "url": "https://github.com/minhdevtry/agy-byom",
+   "stars": 345,
+   "stars_display": "345",
+   "forks": 94,
+   "language": "Go",
+   "license": "MIT",
+   "desc": "Kuota model bawaan Antigravity kamu habis di tengah kerja, padahal langganan model lain masih nganggur? agy-byom itu plugin open source yang bawa modelmu sendiri masuk ke Antigravity. Langganan ChatGPT, Kiro, Anthropic, API yang cocok sama OpenAI atau Anthropic, sampai model lokal Ollama dan LM Studio bisa muncul di pemilih modelnya. Jalannya lewat gateway lokal, tanpa ngoprek aplikasi aslinya. Disukai 345 orang, lisensi MIT.",
+   "cocok": "Buat yang Antigravity-nya sering mentok kuota padahal punya langganan atau model lokal lain.",
+   "category": "Antigravity",
+   "agent": "Antigravity",
+   "edition": 65,
+   "edition_label": "Edisi #65",
+   "date": "2026-12-25",
+   "blog": "spill-repo-skill-antigravity-edisi-65",
+   "tags": [
+    "Antigravity",
+    "Skill",
+    "Go"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "kaochenlong/spectra-app",
+   "owner": "kaochenlong",
+   "repo": "spectra-app",
+   "url": "https://github.com/kaochenlong/spectra-app",
+   "stars": 789,
+   "stars_display": "789",
+   "forks": 33,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "desc": "Agent Antigravity kamu langsung ngoding tanpa rencana, lalu hasilnya melenceng dari yang kamu mau? Spectra itu alat pengembangan berbasis spesifikasi, isinya aplikasi desktop, CLI, dan skill buat coding agent termasuk Antigravity. Agent-nya yang ngusulin perubahan, nulis spesifikasi, dan ngerjain tugasnya, kamu tinggal pantau progresnya dari aplikasi. Nggak perlu lagi ngurus folder spesifikasi dan file Markdown manual. Disukai 789 orang.",
+   "cocok": "Buat yang pengin agent-nya mikir dan nulis rencana dulu sebelum nyentuh kode.",
+   "category": "Antigravity",
+   "agent": "Antigravity",
+   "edition": 65,
+   "edition_label": "Edisi #65",
+   "date": "2026-12-25",
+   "blog": "spill-repo-skill-antigravity-edisi-65",
+   "tags": [
+    "Antigravity",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "ChrisTitusTech/titstack",
+   "owner": "ChrisTitusTech",
+   "repo": "titstack",
+   "url": "https://github.com/ChrisTitusTech/titstack",
+   "stars": 353,
+   "stars_display": "353",
+   "forks": 46,
+   "language": "Shell",
+   "license": "MIT",
+   "desc": "Hasil kerja Antigravity kamu kelihatan jadi, tapi pas dicek ternyata banyak yang kelewat? titstack itu revamp buat Antigravity yang nambahin skill putaran review ke alur kerjanya. Jadi hasil agent nggak langsung dianggap beres, tapi dicek ulang dalam putaran peninjauan sebelum kamu terima. Cocok buat yang capek nemuin lubang di hasil agent belakangan. Disukai 353 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin hasil Antigravity-nya direview dulu, bukan langsung dipercaya.",
+   "category": "Antigravity",
+   "agent": "Antigravity",
+   "edition": 65,
+   "edition_label": "Edisi #65",
+   "date": "2026-12-25",
+   "blog": "spill-repo-skill-antigravity-edisi-65",
+   "tags": [
+    "Antigravity",
+    "Skill",
+    "Shell"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "lbc9168/antigravity-codex-worker",
+   "owner": "lbc9168",
+   "repo": "antigravity-codex-worker",
+   "url": "https://github.com/lbc9168/antigravity-codex-worker",
+   "stars": 267,
+   "stars_display": "267",
+   "forks": 9,
+   "language": "PowerShell",
+   "license": "MIT",
+   "desc": "Konteks Antigravity kamu penuh cuma buat baca log dan diff panjang dari tugas besar? Skill ini bikin Gemini atau Opus di Antigravity jadi arsitek dan peninjau, sementara nulis kodenya didelegasikan ke Codex CLI lokal dalam sandbox. Spesifikasi tugasnya ditulis ringkas, lognya disimpan terpisah, dan hasil akhirnya balik sebagai patch yang ringkas buat direview. Tanpa jembatan MCP atau perantara pihak ketiga. Disukai 267 orang, lisensi MIT.",
+   "cocok": "Buat yang punya Codex CLI lokal dan pengin Antigravity fokus di rencana dan review.",
+   "category": "Antigravity",
+   "agent": "Antigravity",
+   "edition": 65,
+   "edition_label": "Edisi #65",
+   "date": "2026-12-25",
+   "blog": "spill-repo-skill-antigravity-edisi-65",
+   "tags": [
+    "Antigravity",
+    "Skill",
+    "PowerShell"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "biTQ-m/awesome-antigravity-plugins",
+   "owner": "biTQ-m",
+   "repo": "awesome-antigravity-plugins",
+   "url": "https://github.com/biTQ-m/awesome-antigravity-plugins",
+   "stars": 253,
+   "stars_display": "253",
+   "forks": 140,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "desc": "Plugin Antigravity yang bagus itu nyebar di mana mana, nyarinya capek sendiri? Repo ini daftar kurasi plugin Google Antigravity yang dikumpulin di satu tempat. Isinya ada plugin UI, HUD desktop, statusline CLI, bundel MCP, skill, sampai ekstensi marketplace. Tinggal telusuri kategorinya, pilih yang nyambung sama kebutuhanmu, lalu buka repo aslinya. Disukai 253 orang, di-fork 140 kali.",
+   "cocok": "Buat yang baru mulai ngulik Antigravity dan pengin peta pluginnya dulu.",
+   "category": "Antigravity",
+   "agent": "Antigravity",
+   "edition": 65,
+   "edition_label": "Edisi #65",
+   "date": "2026-12-25",
+   "blog": "spill-repo-skill-antigravity-edisi-65",
+   "tags": [
+    "Antigravity",
+    "Skill",
+    "Python"
    ],
    "origin": "SPILL"
   }
