@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -9111,6 +9111,129 @@
     "Antigravity",
     "Skill",
     "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "Paramchoudhary/ResumeSkills",
+   "owner": "Paramchoudhary",
+   "repo": "ResumeSkills",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills",
+   "stars": 3759,
+   "stars_display": "4RB",
+   "forks": 306,
+   "language": null,
+   "license": "MIT",
+   "desc": "CV kamu mentok di screening ATS portal lamaran sebelum sempat dibaca manusia? ResumeSkills itu kumpulan skill agent buat optimasi CV, lamaran kerja, dan pengembangan karier. Claude bisa bantu nulis ulang CV, nyocokin kata kunci sama lowongan target, siapin jawaban wawancara, sampai nyusun strategi cari kerja yang lebih terarah. Jadi CV-nya nggak asal rapi, tapi disesuaikan sama posisi yang kamu incar. Disukai 3.759 orang, lisensi MIT.",
+   "cocok": "Buat fresh graduate, pencari kerja, dan yang lagi pindah karier.",
+   "category": "Claude",
+   "agent": "Claude",
+   "edition": 66,
+   "edition_label": "Edisi #66",
+   "date": "2026-12-26",
+   "blog": "spill-repo-skill-claude-edisi-66",
+   "tags": [
+    "Claude",
+    "Skill"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+   "owner": "Ryze-AI-Adgent",
+   "repo": "marketing-engineering-skills",
+   "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+   "stars": 10215,
+   "stars_display": "10RB",
+   "forks": 624,
+   "language": "JavaScript",
+   "license": "tidak terisi",
+   "desc": "Iklan Google Ads dan Meta Ads kamu jalan, tapi baca hasilnya masih tebak tebakan? Repo ini isinya 49 skill marketing gratis buat Claude Code dan claude.ai. Cakupannya Google Ads, Meta Ads, SEO, sampai visibilitas brand di jawaban AI. Ada juga konektor MCP Ryze buat Google Ads dan Meta Ads, jadi Claude bisa nyambung ke data iklanmu, bukan cuma ngasih saran umum. Disukai 10.215 orang, paling ramai di edisi ini.",
+   "cocok": "Buat marketer, pemilik bisnis, dan freelancer ads yang sudah pakai Claude.",
+   "category": "Claude",
+   "agent": "Claude",
+   "edition": 66,
+   "edition_label": "Edisi #66",
+   "date": "2026-12-26",
+   "blog": "spill-repo-skill-claude-edisi-66",
+   "tags": [
+    "Claude",
+    "Skill",
+    "JavaScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "deanpeters/Product-Manager-Skills",
+   "owner": "deanpeters",
+   "repo": "Product-Manager-Skills",
+   "url": "https://github.com/deanpeters/Product-Manager-Skills",
+   "stars": 8476,
+   "stars_display": "8RB",
+   "forks": 1011,
+   "language": "HTML",
+   "license": "NOASSERTION",
+   "desc": "Jadi product manager tapi framework-nya masih ngumpulin dari ingatan tiap rapat? Repo ini kerangka skill product management yang dibangun dari metode yang sudah teruji di lapangan. Dibuat buat Claude Code, Cowork, Codex, dan agent AI lain, jadi alur mikir PM-nya bisa dipanggil sebagai skill, bukan cuma dibaca sebagai artikel. Cocok buat nyusun keputusan produk yang lebih rapi dan konsisten. Disukai 8.476 orang, di-fork 1.011 kali.",
+   "cocok": "Buat product manager, founder, dan mahasiswa yang lagi belajar product.",
+   "category": "Claude",
+   "agent": "Claude",
+   "edition": 66,
+   "edition_label": "Edisi #66",
+   "date": "2026-12-26",
+   "blog": "spill-repo-skill-claude-edisi-66",
+   "tags": [
+    "Claude",
+    "Skill",
+    "HTML"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "twostraws/SwiftUI-Agent-Skill",
+   "owner": "twostraws",
+   "repo": "SwiftUI-Agent-Skill",
+   "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+   "stars": 6826,
+   "stars_display": "7RB",
+   "forks": 278,
+   "language": null,
+   "license": "MIT",
+   "desc": "Claude kamu nulis SwiftUI tapi polanya sering meleset dari cara SwiftUI yang bener? Repo ini skill agent khusus SwiftUI buat Claude Code, Codex, dan alat AI lain. Tujuannya satu: agent yang bantu ngoding aplikasi Apple kamu diarahkan pakai pola SwiftUI yang tepat, bukan asal jalan. Kecil dan fokus, beda sama koleksi skill raksasa yang isinya campur aduk. Disukai 6.826 orang, lisensi MIT.",
+   "cocok": "Buat developer iOS dan macOS yang ngoding SwiftUI bareng agent AI.",
+   "category": "Claude",
+   "agent": "Claude",
+   "edition": 66,
+   "edition_label": "Edisi #66",
+   "date": "2026-12-26",
+   "blog": "spill-repo-skill-claude-edisi-66",
+   "tags": [
+    "Claude",
+    "Skill"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "zarazhangrui/codebase-to-course",
+   "owner": "zarazhangrui",
+   "repo": "codebase-to-course",
+   "url": "https://github.com/zarazhangrui/codebase-to-course",
+   "stars": 5916,
+   "stars_display": "6RB",
+   "forks": 580,
+   "language": "CSS",
+   "license": "tidak terisi",
+   "desc": "Aplikasi hasil vibe coding kamu jalan, tapi kamu sendiri nggak paham isi codebase-nya? Skill Claude Code ini mengubah codebase apa pun jadi kursus HTML satu halaman yang interaktif dan enak dibaca. Dibuat khusus buat vibe coder non-teknis yang pengin ngerti apa yang sebenarnya sudah dibangun agent-nya. Jadi bukan cuma dapat aplikasi jadi, kamu juga dapat peta buat belajar isinya. Disukai 5.916 orang, di-fork 580 kali.",
+   "cocok": "Buat vibe coder dan pemula yang pengin paham codebase hasil agent-nya.",
+   "category": "Claude",
+   "agent": "Claude",
+   "edition": 66,
+   "edition_label": "Edisi #66",
+   "date": "2026-12-26",
+   "blog": "spill-repo-skill-claude-edisi-66",
+   "tags": [
+    "Claude",
+    "Skill",
+    "CSS"
    ],
    "origin": "SPILL"
   }
