@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -9234,6 +9234,106 @@
     "Claude",
     "Skill",
     "CSS"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "junhoyeo/tokscale",
+   "owner": "junhoyeo",
+   "repo": "tokscale",
+   "url": "https://github.com/junhoyeo/tokscale",
+   "stars": 6104,
+   "stars_display": "6RB",
+   "forks": 494,
+   "language": "Rust",
+   "license": "MIT",
+   "desc": "Kuota agent kamu habis, tapi kamu nggak tahu agent mana yang paling boros token? tokscale melacak pemakaian token lintas AI coding agent langsung dari terminal. Jadi kamu bisa lihat agent mana yang makan token paling banyak, bukan nebak dari tagihan doang. Ada juga leaderboard global dengan triliunan token yang sudah terlacak. Disukai 6.104 orang, lisensi MIT, update terakhir hari ini.",
+   "cocok": "Buat yang jalanin Hermes bareng agent lain dan pengin tahu tokennya lari ke mana.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 67,
+   "edition_label": "Edisi #67",
+   "date": "2026-12-27",
+   "blog": "spill-repo-skill-hermes-edisi-67",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Rust"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "uzairansaruzi/hermex",
+   "owner": "uzairansaruzi",
+   "repo": "hermex",
+   "url": "https://github.com/uzairansaruzi/hermex",
+   "stars": 2349,
+   "stars_display": "2RB",
+   "forks": 300,
+   "language": "Swift",
+   "license": "MIT",
+   "desc": "Hermes kamu jalan di server atau laptop, tapi ngontrolnya harus buka laptop terus? hermex itu aplikasi iPhone native buat agent Hermes kamu. Jadi agent yang biasanya kamu ajak ngobrol dari terminal bisa kamu pantau dan perintah dari HP. Dibangun pakai Swift, bukan webview tempelan, jadi rasanya aplikasi beneran. Disukai 2.349 orang, di-fork 300 kali, lisensi MIT.",
+   "cocok": "Buat pengguna iPhone yang pengin Hermes-nya tetap bisa dijangkau dari HP.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 67,
+   "edition_label": "Edisi #67",
+   "date": "2026-12-27",
+   "blog": "spill-repo-skill-hermes-edisi-67",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Swift"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "abundantbeing/hermes-browser-extension",
+   "owner": "abundantbeing",
+   "repo": "hermes-browser-extension",
+   "url": "https://github.com/abundantbeing/hermes-browser-extension",
+   "stars": 1964,
+   "stars_display": "2RB",
+   "forks": 199,
+   "language": "JavaScript",
+   "license": "MIT",
+   "desc": "Lagi baca halaman web, terus pengin Hermes langsung paham konteksnya tanpa copy paste panjang? Ekstensi ini panel samping native di browser buat Hermes Agent. Dia menyambungkan konteks web yang lagi kamu buka ke runtime Hermes lokalmu. Jadi halaman yang kamu baca bisa langsung jadi bahan kerja agent, bukan kamu salin manual sepotong sepotong. Disukai 1.964 orang, update terakhir hari ini.",
+   "cocok": "Buat yang riset di browser dan pengin Hermes ikut baca halaman yang sama.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 67,
+   "edition_label": "Edisi #67",
+   "date": "2026-12-27",
+   "blog": "spill-repo-skill-hermes-edisi-67",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "JavaScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "edonadei/caliper",
+   "owner": "edonadei",
+   "repo": "caliper",
+   "url": "https://github.com/edonadei/caliper",
+   "stars": 251,
+   "stars_display": "251",
+   "forks": 28,
+   "language": "Rust",
+   "license": "MIT",
+   "desc": "Skill dan rules Hermes kamu makin banyak, tapi mana yang beneran membantu dan mana yang cuma makan token? caliper menjalankan agent aslimu dengan dan tanpa skill, MCP, dan rules, lalu membandingkan hasilnya. Dia juga nunjukin berapa biaya token tiap tambahan itu. Mendukung Hermes, Claude Code, Codex, Pi, Antigravity, dan OpenCode. Kecil, disukai 251 orang, tapi idenya kepakai banget.",
+   "cocok": "Buat yang koleksi skill-nya sudah numpuk dan pengin bersih bersih pakai data.",
+   "category": "Hermes",
+   "agent": "Hermes",
+   "edition": 67,
+   "edition_label": "Edisi #67",
+   "date": "2026-12-27",
+   "blog": "spill-repo-skill-hermes-edisi-67",
+   "tags": [
+    "Hermes",
+    "Skill",
+    "Rust"
    ],
    "origin": "SPILL"
   }
