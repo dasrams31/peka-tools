@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "tools": [
   {
    "name": "wshobson/agents",
@@ -9334,6 +9334,106 @@
     "Hermes",
     "Skill",
     "Rust"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "slkiser/opencode-quota",
+   "owner": "slkiser",
+   "repo": "opencode-quota",
+   "url": "https://github.com/slkiser/opencode-quota",
+   "stars": 1246,
+   "stars_display": "1RB",
+   "forks": 149,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "Kuota OpenCode kamu habis di tengah sesi, tanpa tahu sisa dan kapan resetnya? opencode-quota menampilkan rate limit, timer reset, dan belanja API langsung di dalam OpenCode. Dia melacak Claude, Codex, Copilot, Cursor, Gemini, dan 10 provider lain lebih, termasuk provider custom. Jadi kamu tahu provider mana yang paling dekat limit. Disukai 1.246 orang, lisensi MIT.",
+   "cocok": "Buat pengguna OpenCode yang sering kena limit di tengah jalan dan pengin lihat sisa kuotanya tanpa keluar aplikasi.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 68,
+   "edition_label": "Edisi #68",
+   "date": "2026-12-28",
+   "blog": "spill-repo-skill-opencode-edisi-68",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "cortexkit/magic-context",
+   "owner": "cortexkit",
+   "repo": "magic-context",
+   "url": "https://github.com/cortexkit/magic-context",
+   "stars": 2741,
+   "stars_display": "3RB",
+   "forks": 172,
+   "language": "TypeScript",
+   "license": "MIT",
+   "desc": "Sesi OpenCode kamu makin panjang, konteksnya penuh, terus agent mulai lupa keputusan awal? magic-context lapisan memori buat coding agent yang mengelola konteksnya sendiri. Klaim repo-nya: konteks tanpa batas, satu sesi buat selamanya. Bagian dari CortexKit, disukai 2.741 orang, lisensi MIT. Klaim itu tetap klaim repo, hasil di proyekmu bisa beda.",
+   "cocok": "Buat yang sesi codingnya panjang dan capek ngulang konteks yang sama tiap sesi baru.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 68,
+   "edition_label": "Edisi #68",
+   "date": "2026-12-28",
+   "blog": "spill-repo-skill-opencode-edisi-68",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "jgravelle/jcodemunch-mcp",
+   "owner": "jgravelle",
+   "repo": "jcodemunch-mcp",
+   "url": "https://github.com/jgravelle/jcodemunch-mcp",
+   "stars": 2931,
+   "stars_display": "3RB",
+   "forks": 379,
+   "language": "Python",
+   "license": "NOASSERTION (gratis non-komersial, komersial lisensi sekali bayar)",
+   "desc": "OpenCode kamu baca file utuh cuma buat nemu satu fungsi, tokennya kebuang di situ? jcodemunch-mcp mengambil kode di level simbol, jadi agent ambil fungsi yang dibutuhkan, bukan seluruh file. Jalan lokal, benchmark repo-nya catat 96,2 persen token lebih hemat per lookup. Disukai 2.931 orang. Gratis non-komersial, komersial lisensi sekali bayar.",
+   "cocok": "Buat yang proyeknya besar dan tokennya habis buat baca file yang sebenarnya nggak perlu dibaca utuh.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 68,
+   "edition_label": "Edisi #68",
+   "date": "2026-12-28",
+   "blog": "spill-repo-skill-opencode-edisi-68",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "Python"
+   ],
+   "origin": "SPILL"
+  },
+  {
+   "name": "logancyang/obsidian-copilot",
+   "owner": "logancyang",
+   "repo": "obsidian-copilot",
+   "url": "https://github.com/logancyang/obsidian-copilot",
+   "stars": 8164,
+   "stars_display": "8RB",
+   "forks": 800,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "desc": "Catatanmu numpuk di Obsidian, tapi OpenCode kamu nggak bisa ikut baca konteksnya? obsidian-copilot menjalankan agent langsung di dalam Obsidian, termasuk OpenCode, Codex, dan Claude Code. Vault catatanmu jadi bahan kerja agent, tanpa copy paste sepotong sepotong. Repo terbesar edisi ini, disukai 8.164 orang, lisensi AGPL-3.0.",
+   "cocok": "Buat pengguna Obsidian yang pengin OpenCode ikut kerja dari catatan yang sudah dia kumpulkan.",
+   "category": "OpenCode",
+   "agent": "OpenCode",
+   "edition": 68,
+   "edition_label": "Edisi #68",
+   "date": "2026-12-28",
+   "blog": "spill-repo-skill-opencode-edisi-68",
+   "tags": [
+    "OpenCode",
+    "Skill",
+    "TypeScript"
    ],
    "origin": "SPILL"
   }
