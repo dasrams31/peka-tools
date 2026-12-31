@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 /* Anime card 2027 layout (locked 31 Dec 2026, see peka-content/ANIME-DESIGN-SYSTEM.md):
-   yellow halftone canvas, cream shape + large character panel on the right running
+   yellow halftone canvas, cream shape + tall adult full-body character panel on the right running
    full to the hero bottom edge, big black/orange type narrowed to the left,
    small real logo, orange sparkles. No blur anywhere. Function/JS unchanged. */
   :root { --bg: #ffd60a; --panel: #ffffff; --panel2: #fff7e0; --cream: #fff7e0;
@@ -45,7 +45,7 @@
   nav a:hover { background: var(--panel); border-color: var(--ink); }
   nav a.on { background: var(--ink); border-color: var(--ink); color: var(--yel); box-shadow: 3px 3px 0 rgba(17,17,17,.35); }
 
-  /* hero: reference card 2027, text left two thirds, character panel right third */
+  /* hero: reference card 2027, text left, tall adult full-body character right, shoes at hero bottom */
   .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, .9fr);
     align-items: end; min-height: 472px; margin: 10px 0 26px; overflow: hidden; }
   .hero::before { content: ""; position: absolute; right: -110px; bottom: -210px;
@@ -69,7 +69,7 @@
     text-transform: uppercase; color: var(--dim); }
   .hero-char { position: relative; z-index: 1; align-self: end; line-height: 0;
     display: flex; align-items: flex-end; justify-content: flex-end; height: 100%; }
-  .hero-char img { width: min(100%, 372px); display: block; }
+  .hero-char img { height: 500px; width: auto; max-width: none; display: block; }
   .spark { position: absolute; color: var(--orange); font-weight: 800; z-index: 1; line-height: 1; }
 
   .controls { background: var(--panel); border: 2.5px solid var(--ink); border-radius: 20px;
@@ -185,7 +185,7 @@
   .banner p { color: var(--mut); margin-top: 6px; line-height: 1.6; font-size: 15px; font-weight: 500; }
   @media (max-width: 860px) {
     .hero { grid-template-columns: minmax(0, 1.35fr) minmax(220px, .85fr); min-height: 420px; }
-    .hero-char img { width: min(100%, 310px); }
+    .hero-char img { height: 420px; }
     h1 { font-size: 52px; }
   }
   @media (max-width: 640px) {
@@ -208,7 +208,7 @@
     .stats > div { min-width: 0; padding: 8px 11px; border-radius: 12px; box-shadow: 3px 3px 0 var(--ink); }
     .stats b { font-size: 20px; }
     .stats span { font-size: 10px; }
-    .hero-char img { width: 168px; max-width: none; transform: translateX(22px); }
+    .hero-char img { height: 320px; transform: translateX(10px); }
     .controls { padding: 16px; border-radius: 18px; box-shadow: 5px 5px 0 var(--ink); }
     .search kbd { display: none; }
     .row { padding: 16px; gap: 12px; }
@@ -245,7 +245,7 @@
         <p class="sub">Kumpulan repo dan skill open source pilihan Peka, diringkas Bahasa Indonesia dan diverifikasi ke GitHub-nya. Cari nama repo, saring kategori atau bahasa, simpan yang mau dicoba nanti.</p>
         <div class="stats" id="stats"></div>
       </div>
-      <div class="hero-char"><img src="character-hug-anime-2027-v1.png?v=20261231" alt="Karakter anime Peka meluk logo"></div>
+      <div class="hero-char"><img src="character-hug-anime-2027-v1.png?v=20261231c" alt="Karakter anime dewasa tinggi Peka, rok panjang krem, meluk maskot P"></div>
     </div>
     <div class="controls">
       <div class="search">
